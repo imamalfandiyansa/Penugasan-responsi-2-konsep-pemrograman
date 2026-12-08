@@ -252,8 +252,8 @@ Contoh:
 **Q: Boleh menggunakan AI (ChatGPT, Claude, dll.)?**
 A: Boleh sebagai alat bantu belajar, tetapi kode harus dipahami sepenuhnya.
 
-**Q: Apakah wajib menerapkan semua materi?**
-A: Tidak wajib, tetapi nilai Penerapan Materi dihitung per materi. Materi yang tidak diterapkan berarti poinnya 0.
+**Q: Bagimana jika terdapat materi yang tidak diterapkan?**
+A: Materi yang tidak diterapkan berarti poinnya 0.
 
 **Q: Boleh menambahkan fitur di luar fitur minimal?**
 A: Sangat boleh, dan dapat poin bonus.
