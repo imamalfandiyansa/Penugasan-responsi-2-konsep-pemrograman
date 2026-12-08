@@ -39,9 +39,8 @@ Materi praktikum yang menjadi acuan:
 | 7 | Pointers |
 | 8 | String |
 | 9 | Struct |
-| 10 | Single Linked List |
-| 11 | Doubly Linked List & Circular Linked List |
-| 12 | Recursion |
+| 10 | Single Linked List, Doubly Linked List atau Circular Linked List |
+| 11 | Recursion |
 
 ---
 
@@ -125,9 +124,8 @@ Agar mendapat nilai penuh pada suatu materi, materi tersebut harus diterapkan **
 | 7 | Pointers | Menggunakan *pass by reference*, pointer ke struct, dan alokasi memori dinamis (`malloc`/`free`). |
 | 8 | String | Menggunakan fungsi dari `string.h` (misal `strcpy`, `strcmp`, `strlen`, `strcat`) dan input string yang aman (misal `fgets`). |
 | 9 | Struct | Minimal **1 struct** yang digunakan sebagai tipe data utama program (array of struct atau node linked list). |
-| 10 | Single Linked List | Implementasi operasi **insert, delete, search, dan display**. |
-| 11 | Doubly / Circular Linked List | Implementasi **minimal salah satu**, dengan penelusuran maju–mundur (doubly) atau berputar (circular). |
-| 12 | Recursion | Minimal **1 fungsi rekursif** yang relevan dengan program (misal pencarian, pengurutan, penelusuran linked list, *flood fill*). Contoh terpisah seperti faktorial yang tidak dipakai program **tidak dihitung**. |
+| 10 | Single Linked List Atau Doubly / Circular Linked List | Implementasi **minimal salah satu**, Implementasi operasi **insert, delete, search, dan display** dengan penelusuran maju–mundur untuk doubly atau berputar untuk circular. |
+| 11 | Recursion | Minimal **1 fungsi rekursif** yang relevan dengan program (misal pencarian, pengurutan, penelusuran linked list, *flood fill*). Contoh terpisah seperti faktorial yang tidak dipakai program **tidak dihitung**. |
 
 > 💡 **Wajib:** Pada laporan, sertakan **tabel pemetaan materi** yang menunjukkan di fungsi/baris mana setiap materi diterapkan. Materi yang tidak dicantumkan di tabel dapat terlewat saat penilaian.
 
@@ -157,9 +155,8 @@ Agar mendapat nilai penuh pada suatu materi, materi tersebut harus diterapkan **
 | 6 | Pointers | 6 |
 | 7 | String | 5 |
 | 8 | Struct | 5 |
-| 9 | Single Linked List | 6 |
-| 10 | Doubly / Circular Linked List | 6 |
-| 11 | Recursion | 6 |
+| 9 | Single Linked List atau Doubly / Circular Linked List | 12 |
+| 10 | Recursion | 6 |
 | | **Total** | **60** |
 
 Setiap materi dinilai dengan skala berikut:
