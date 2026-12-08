@@ -106,7 +106,7 @@ Praktikan boleh mengajukan tema sendiri **dengan syarat**:
 6. Memori yang dialokasikan dengan `malloc`/`calloc` **wajib dibebaskan** dengan `free` sebelum program selesai.
 7. Kode harus **rapi**: indentasi konsisten, nama variabel/fungsi yang jelas, dan diberi **komentar singkat** pada bagian-bagian penting.
 8. **Hindari** penggunaan variabel global yang berlebihan.
-9. Program harus merupakan **hasil karya sendiri**. Indikasi plagiarisme (antar praktikan maupun dari internet/AI tanpa pemahaman) akan dikenai sanksi sesuai bagian [Deadline & Sanksi](#-deadline--sanksi).
+9. Program harus merupakan **hasil karya sendiri**. Indikasi plagiarisme (antar praktikan maupun dari internet/AI tanpa pemahaman) akan dikenai sanksi sesuai bagian [Deadline & Sanksi](#deadline--sanksi).
 
 ---
 
@@ -184,7 +184,7 @@ Setiap materi dinilai dengan skala berikut:
 
 ### E. Laporan (15%)
 - Mengikuti template yang diberikan.
-- Kelengkapan isi sesuai [Ketentuan Laporan](#-ketentuan-laporan).
+- Kelengkapan isi sesuai [Ketentuan Laporan](#ketentuan-laporan).
 - Penjelasan jelas dan sesuai dengan kode yang dikumpulkan.
 
 ---
