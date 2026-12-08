@@ -7,16 +7,16 @@
 
 ## Daftar Isi
 
-1. [Deskripsi Tugas](#-deskripsi-tugas)
-2. [Pilihan Tema](#-pilihan-tema)
-3. [Ketentuan Umum](#-ketentuan-umum)
-4. [Ketentuan Penerapan Materi](#-ketentuan-penerapan-materi)
-5. [Bobot Penilaian](#-bobot-penilaian)
-6. [Ketentuan Laporan](#-ketentuan-laporan)
-7. [Teknis Pengumpulan](#-teknis-pengumpulan)
-8. [Deadline & Sanksi](#-deadline--sanksi)
-9. [FAQ](#-faq)
-10. [Kontak Asisten](#-kontak-asisten)
+1. [Deskripsi Tugas](#deskripsi-tugas)
+2. [Pilihan Tema](#pilihan-tema)
+3. [Ketentuan Umum](#ketentuan-umum)
+4. [Ketentuan Penerapan Materi](#ketentuan-penerapan-materi)
+5. [Bobot Penilaian](#bobot-penilaian)
+6. [Ketentuan Laporan](#ketentuan-laporan)
+7. [Teknis Pengumpulan](#teknis-pengumpulan)
+8. [Deadline & Sanksi](#deadline--sanksi)
+9. [FAQ](#faq)
+10. [Kontak Asisten](#kontak-asisten)
 
 ---
 
@@ -133,7 +133,7 @@ Agar mendapat nilai penuh pada suatu materi, materi tersebut harus diterapkan **
 
 ---
 
-## 📊 Bobot Penilaian
+## Bobot Penilaian
 
 ### A. Komponen Nilai
 
@@ -234,9 +234,9 @@ Contoh:
 
 ---
 
-## ⏰ Deadline & Sanksi
+## Deadline & Sanksi
 
-**📅 Rabu, 23 Desember 2026, pukul 23.59 WIB**
+** Rabu, 23 Desember 2026, pukul 23.59 WIB**
 
 | Pelanggaran | Sanksi |
 |-------------|--------|
