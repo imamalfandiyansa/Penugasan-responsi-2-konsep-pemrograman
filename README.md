@@ -124,7 +124,7 @@ Agar mendapat nilai penuh pada suatu materi, materi tersebut harus diterapkan **
 | 7 | Pointers | Menggunakan *pass by reference*, pointer ke struct, dan alokasi memori dinamis (`malloc`/`free`). |
 | 8 | String | Menggunakan fungsi dari `string.h` (misal `strcpy`, `strcmp`, `strlen`, `strcat`) dan input string yang aman (misal `fgets`). |
 | 9 | Struct | Minimal **1 struct** yang digunakan sebagai tipe data utama program (array of struct atau node linked list). |
-| 10 | Single Linked List Atau Doubly / Circular Linked List | Implementasi **minimal salah satu**, Implementasi operasi **insert, delete, search, dan display** dengan penelusuran maju–mundur untuk doubly atau berputar untuk circular. |
+| 10 | Single Linked List Atau Doubly / Circular Linked List | Implementasi **minimal salah satu**, Implementasi operasi **insert, delete, search, dan display**, serta penelusuran maju–mundur untuk doubly atau berputar untuk circular. |
 | 11 | Recursion | Minimal **1 fungsi rekursif** yang relevan dengan program (misal pencarian, pengurutan, penelusuran linked list, *flood fill*). Contoh terpisah seperti faktorial yang tidak dipakai program **tidak dihitung**. |
 
 > 💡 **Wajib:** Pada laporan, sertakan **tabel pemetaan materi** yang menunjukkan di fungsi/baris mana setiap materi diterapkan. Materi yang tidak dicantumkan di tabel dapat terlewat saat penilaian.
