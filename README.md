@@ -250,21 +250,30 @@ Contoh:
 ## FAQ
 
 **Q: Boleh menggunakan AI (ChatGPT, Claude, dll.)?**
+
 A: Boleh sebagai alat bantu belajar, tetapi kode harus dipahami sepenuhnya.
 
+
 **Q: Bagimana jika terdapat materi yang tidak diterapkan?**
+
 A: Materi yang tidak diterapkan berarti poinnya 0.
 
+
 **Q: Boleh menambahkan fitur di luar fitur minimal?**
+
 A: Sangat boleh, dan dapat poin bonus.
 
+
 **Q: Compiler apa yang digunakan saat penilaian?**
+
 A: `gcc`. Pastikan program dapat dikompilasi dengan perintah:
 ```bash
 gcc NIM_NamaLengkap_Responsi2.c -o program
 ```
 
+
 **Q: Bolehkah memakai `system("cls")` atau `conio.h`?**
+
 A: `system("cls")`/`system("clear")` boleh. `conio.h` **tidak disarankan** karena bukan standard library dan tidak tersedia di semua sistem operasi.
 
 ---
